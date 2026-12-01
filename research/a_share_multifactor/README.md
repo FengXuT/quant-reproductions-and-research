@@ -6,7 +6,7 @@
 
 ## 目录与运行
 
-[five_factor_final.py](five_factor_final.py) 是个人五因子回测入口，[study.py](study.py) 计算评分，[portfolio.py](portfolio.py) 处理成交、持仓与费用，[fundamentals.py](fundamentals.py) 按披露时间整理财报。比赛版独立维护。
+[five_factor_final.py](five_factor_final.py) 是个人五因子回测入口，[study.py](study.py) 计算评分，[portfolio.py](portfolio.py) 处理成交、持仓与费用，[fundamentals.py](fundamentals.py) 按披露时间整理财报。
 
 先按[承压因子项目](../../research/pressure_relative_volatility/)的说明准备上游行情 DuckDB 和指数文件。将个人研究目录的 data 放在本目录下，安装依赖后运行：
 
