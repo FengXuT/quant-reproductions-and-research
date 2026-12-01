@@ -14,7 +14,7 @@ import pandas as pd
 from download import DATA, ROOT
 from filings import ITEMS, collect, sources
 
-UPSTREAM=ROOT.parents[1]/"research_reports"/"02_huatai_stabilization"
+UPSTREAM=ROOT.parents[1]/"research"/"pressure_relative_volatility"
 DB=UPSTREAM/"data"/"factor"/"ashare_pit.duckdb"
 OUT=ROOT/"results"
 OUT.mkdir(exist_ok=True)

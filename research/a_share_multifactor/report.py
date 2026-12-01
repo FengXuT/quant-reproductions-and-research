@@ -17,7 +17,7 @@ def table(headers, rows):
 
 def run():
     trial = OUT / "five_factor_final"
-    reference = ROOT.parents[1] / "research_reports/02_huatai_stabilization/FACTOR_REPORT.html"
+    reference = ROOT.parents[1] / "research/pressure_relative_volatility/FACTOR_REPORT.html"
     css = reference.read_text(encoding="utf-8").split("<style>", 1)[1].split("</style>", 1)[0]
     scores, returns, stress, groups = [], [], [], []
     tapes = {}
